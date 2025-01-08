@@ -23,8 +23,11 @@ This is what the script should looked like:
 ![image](https://github.com/user-attachments/assets/14648c0f-2225-480e-b665-4e54412784ca)
 
 Make UI visible
+
 Parent Verifier API Link to 2Box
+
 Make Verifier API Link visible
+
 
 
 Get query string parameter generatecode → code
