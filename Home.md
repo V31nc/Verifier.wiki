@@ -12,7 +12,17 @@ Import and paste the code in your website
 
 ![image](https://github.com/user-attachments/assets/950b1bb7-774d-419e-899e-62d264debf78)
 
-### Step 3 - Generate a API Link
+### Step 3 - Check for tags
+
+Check for the script by going to `Page/Verifier/Contents/Script`
+
+![image](https://github.com/user-attachments/assets/b856c513-d4ed-4953-bdbd-ae45cd975a6e)
+
+This is what the script should looked like:
+
+![image](https://github.com/user-attachments/assets/14648c0f-2225-480e-b665-4e54412784ca)
+
+### Step 30 - Generate a API Link
 
 In your CatWeb browser, go to `verifier.rbx/API_Link_Generator`
 
