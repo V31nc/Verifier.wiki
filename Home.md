@@ -22,6 +22,31 @@ This is what the script should looked like:
 
 ![image](https://github.com/user-attachments/assets/14648c0f-2225-480e-b665-4e54412784ca)
 
+Make UI visible
+Parent Verifier API Link to 2Box
+Make Verifier API Link visible
+
+
+Get query string parameter generatecode → code
+
+Get query string parameter website → website
+
+If {code} is equal to true
+
+Set r to random 100000 999999
+
+Set variable a to api.verifier
+
+Set variable b to .rbx?authorize=true
+
+Set variable c to &code=l{r}
+
+Set variable d to &targetsite=
+
+Broadcast code:l{r} across page
+
+Redirect to {a}{b}{c}{d}{website)
+
 ### Step 30 - Generate a API Link
 
 In your CatWeb browser, go to `verifier.rbx/API_Link_Generator`
