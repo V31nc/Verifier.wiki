@@ -22,14 +22,16 @@ This is what the script should looked like:
 
 ![image](https://github.com/user-attachments/assets/14648c0f-2225-480e-b665-4e54412784ca)
 
+<pre>
 Make UI visible
 
 Parent Verifier API Link to 2Box
 
 Make Verifier API Link visible
+</pre>
 
 
-
+<pre>
 Get query string parameter generatecode → code
 
 Get query string parameter website → website
@@ -49,6 +51,7 @@ Set variable d to &targetsite=
 Broadcast code:l{r} across page
 
 Redirect to {a}{b}{c}{d}{website)
+</pre>
 
 ### Step 30 - Generate a API Link
 
